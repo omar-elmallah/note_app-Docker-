@@ -1,0 +1,8 @@
+body{font-family:system-ui,Segoe UI,Arial;padding:1rem;max-width:800px;margin:auto;background:#f7f7fb}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+nav a{margin-inline-start:1rem}
+.flash{background:#fff3cd;padding:.5rem;border:1px solid #ffeeba;border-radius:8px}
+.notes{list-style:none;padding:0}
+.notes li{background:#fff;padding:1rem;margin:.5rem 0;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+form button{padding:.4rem .8rem;border-radius:8px;border:1px solid #ddd;cursor:pointer}
+input,textarea{width:100%;padding:.5rem;margin:.3rem 0 .8rem;border-radius:8px;border:1px solid #ddd}

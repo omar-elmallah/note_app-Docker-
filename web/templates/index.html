@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+{% if notes %}
+<ul class="notes">
+{% for n in notes %}
+<li>
+<h3>{{ n.title }}</h3>
+<p>{{ n.content }}</p>
+<form action="/delete/{{ n.id }}" method="post">
+<button type="submit">حذف</button>
+</form>
+</li>
+{% endfor %}
+</ul>
+{% else %}
+<p>لا توجد ملاحظات حتى الآن.</p>
+{% endif %}
+{% endblock %}

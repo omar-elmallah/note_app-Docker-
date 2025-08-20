@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notes</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+<header>
+<h1>📒 Notes</h1>
+<nav>
+<a href="/">الرئيسية</a>
+<a href="/add">إضافة ملاحظة</a>
+</nav>
+</header>
+
+
+<main>
+{% with messages = get_flashed_messages() %}
+{% if messages %}
+<ul class="flash">
+{% for m in messages %}<li>{{ m }}</li>{% endfor %}
+</ul>
+{% endif %}
+{% endwith %}
+{% block content %}{% endblock %}
+</main>
+</body>
+</html>
